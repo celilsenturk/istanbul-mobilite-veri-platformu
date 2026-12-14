@@ -1,0 +1,13 @@
+Oturum 6 Ödevi Kanıt Kodu: EFB0CF
+GitHub Kullanıcısı: celilsenturk
+Depo Bağlantısı: https://github.com/celilsenturk/istanbul-mobilite-veri-platformu
+
+Kontrol Çıktısı:
+Oturum 6 ödevi sınanıyor.
+
+  Ödev dosyası        TAMAM  CREATE var, performans notunun üç sorusu cevaplı
+  Köprü gold tablosu  TAMAM  40083 satır, 207834 ölçüm
+  Haftalık tablo      TAMAM  37226 satır, 1 dosya; gecen_hafta ve fark doğru
+  Tekrar çalıştırma   TAMAM  dosya Spark'ta ikinci kez çalıştı; satır sayısı ve farkların toplamı değişmedi
+
+Ödev tamam. Kanıt kodu: EFB0CF (GitHub kullanıcısı: celilsenturk)
