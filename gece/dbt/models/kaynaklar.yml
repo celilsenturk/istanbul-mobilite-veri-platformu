@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  # Bronze: gece gece yüklenen veriler. _gece satırın hangi gecenin yüklemesinden geldiğini söyler.
+  - name: bronze
+    database: lake
+    schema: bronze
+    tables:
+      - name: trafik_gece   # trafik API'sinin kayıtları (oturum)
+      - name: toplu_gece    # toplu ulaşım dosyaları (ödev)

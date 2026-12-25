@@ -1,0 +1,4 @@
+# dbt'nin ve DuckDB'nin çalışma dosyaları depoya girmez: derlenen SQL, kayıtlar ve DuckDB'nin geçici dosyaları
+target/
+logs/
+.tmp/

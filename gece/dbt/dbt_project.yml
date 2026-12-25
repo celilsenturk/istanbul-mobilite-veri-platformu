@@ -1,0 +1,20 @@
+# Gece zinciri | dbt projesi: bronze'daki API kayıtlarından köprü hücrelerinin silver tablosunu kurar.
+# Bağlantı bilgisi bu klasörde değil, ~/.dbt/profiles.yml dosyasındadır; dosyayı oturumlar/09/hazirlik.sh yazar.
+# Çalıştırma, depo kökünde: dbt-core run --project-dir gece/dbt --select trafik_gece
+name: gece
+version: "1.0.0"
+config-version: 2
+profile: lab
+
+model-paths: ["models"]
+macro-paths: ["macros"]
+
+flags:
+  send_anonymous_usage_stats: false
+
+models:
+  gece:
+    +database: lake
+    +materialized: table
+    silver:
+      +schema: silver

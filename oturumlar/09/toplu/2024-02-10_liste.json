@@ -1,0 +1,21 @@
+{
+  "gece": "2024-02-10",
+  "olcum_gunu": "2024-02-09",
+  "dosyalar": [
+    {
+      "tur": "rayli",
+      "dosya": "2024-02-10_rayli.csv.gz",
+      "satir": 405
+    },
+    {
+      "tur": "karayolu",
+      "dosya": "2024-02-10_karayolu.csv.gz",
+      "satir": 12891
+    },
+    {
+      "tur": "deniz",
+      "dosya": "2024-02-10_deniz.csv.gz",
+      "satir": 681
+    }
+  ]
+}
